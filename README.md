@@ -10,7 +10,7 @@ Sales, cost and cash-flow records from Es SiGemoy, a beverage business (es teler
 | Drink cups sold | 4,375 |
 | Net profit (includes February startup costs) | Rp10,080,811 |
 
-## Files
+## Files (Open Each File Above and Click On "View Raw")
 
 - `Es_SiGemoy_Final.xlsx`: financial summary, sales analysis, statements, daily records and cost calculations
 - `Es_SiGemoy_Dashboard.pbix`: Power BI dashboard (monthly performance, menu and days, expenses)
